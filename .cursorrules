@@ -1,0 +1,18 @@
+# NewsFlow — Cursor / AI rules
+
+## Project
+
+- Flutter app: real news via NewsAPI.org `v2/top-headlines` with `country` + `category`.
+- Structure: `lib/models`, `lib/services`, `lib/screens`, `lib/widgets`, `lib/main.dart`.
+
+## Conventions
+
+- Prefer null-safe models with `fromJson`; never assume optional API fields exist.
+- Keep HTTP and URLs in `NewsApiService` only; UI uses services, not raw `http` calls.
+- API key: `String.fromEnvironment('NEWS_API_KEY')` — document `--dart-define` in README; avoid committing real keys to public repos.
+- Material 3, loading indicators, user-visible errors + retry on list screen.
+
+## Edits
+
+- Match existing style; avoid drive-by refactors unrelated to the task.
+- After meaningful changes, update `README.md`, `.plan`, and `.progress` when used for this repo.

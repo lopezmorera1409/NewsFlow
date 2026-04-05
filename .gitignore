@@ -1,0 +1,25 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# IDE
+.idea/
+*.iml
+# Local run config may contain NEWS_API_KEY — do not commit.
+.vscode/launch.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (never commit API keys)
+.env
+*.env
+
+# Internal / local tracking (optional)
+.tracking

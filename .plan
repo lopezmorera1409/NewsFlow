@@ -1,0 +1,10 @@
+# NewsFlow implementation plan
+
+## Goal
+
+University-ready Flutter app: login → category grid → NewsAPI headlines → detail + external link.
+
+## Status
+
+- Models, services, screens, widgets, README, and delivery template (`ENTREGA_Practica5.md`) in repo.
+- Optional: Firebase auth, pagination, FlutterFlow mirror of API calls.
